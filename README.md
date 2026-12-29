@@ -8,3 +8,5 @@ I write about markets, macro data and energy on [caiomarchesani.com](https://cai
 About: https://caiomarchesani.com/about/
 
 Marchesani Notes: https://marchesaninotes.com/about/
+
+Crunchbase: https://www.crunchbase.com/person/caio-marchesani
